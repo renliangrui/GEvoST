@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and results (too large for GitHub)
+data/
+results/
+*.h5ad
+*.h5
+*.loom
+*.npz
+*.pth
+
+# System
+.DS_Store
+Thumbs.db

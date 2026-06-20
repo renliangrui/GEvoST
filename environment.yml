@@ -1,0 +1,45 @@
+name: gevost
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+
+  # ── Deep learning ──────────────────────────────────────────
+  - pytorch=2.4.0
+  - torchvision
+  - pytorch-cuda=12.4       
+  - faiss-gpu                
+
+  # ── Scientific computing ────────────────────────────────────
+  - numpy
+  - scipy
+  - scikit-learn
+  - pandas
+
+  # ── Bioinformatics ──────────────────────────────────────────
+  - scanpy>=1.9
+  - anndata
+  - leidenalg               
+
+  # ── Visualization ───────────────────────────────────────────
+  - matplotlib
+  - seaborn
+  - plotly
+
+  # ── Utilities ───────────────────────────────────────────────
+  - tqdm
+  - pynvml                   
+
+  # ── R (for mclust clustering) ───────────────────────────────
+  # After conda install, run in R: install.packages("mclust")
+  - r-base>=4.1
+
+  - pip:
+      - python-ot             
+      - umap-learn            
+      - harmonypy             
+      - kaleido               
