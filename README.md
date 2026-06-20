@@ -6,7 +6,7 @@
 
 ![GEvoST Framework](Framework/GEvoST_overflow_refine.png)
 
-As a unified and annotation-free framework, GEvoST jointly models transcriptional similarity and spatial proximity across spatially resolved tissue slices to simultaneously resolve cell-type composition, spatial domain organization, and cross-slice developmental correspondence. It supports diverse downstream analyses, such as spatial domain identification, cross-slice alignment, multi-perspective developmental pattern discovery, cell fate and uncertainty quantification, and tumour microenvironment (TME) characterization.
+GEvoST is a unified graph framework that reconstructs developmental programs across space and time by integrating within-slice spatial/expression context and learning cross-slice correspondences and state transitions. As an annotation-free framework, GEvoST jointly models transcriptional similarity and spatial proximity across spatially resolved tissue slices to simultaneously resolve cell-type composition, spatial domain organization, and cross-slice developmental correspondence. It supports diverse downstream analyses, such as spatial domain identification, cross-slice alignment, multi-perspective developmental pattern discovery, cell fate and uncertainty quantification, and tumour microenvironment (TME) characterization.
 
 ## Repository Structure
 
